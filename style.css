@@ -13,6 +13,14 @@ button{
   cursor:pointer;
 }
 
+h2{
+  color:var(--main-color);
+  font-family: var(--second-font);  
+  font-weight: bold;
+}
+
+
+
 .title{
   font-family: var(--main-font);
   color:brown;
@@ -111,3 +119,20 @@ button{
   border:none;
 }
 
+.add-item{
+  padding:10px 20px;
+  background-color: var(--main-color);
+  border:none;
+  color:white;
+  font-family: var(--second-font);
+  font-weight: bold;
+  border-radius:50px;
+}
+
+.add-item:hover{
+  background-color: black;
+}
+
+#total-list{
+  font-family: var(--second-font);
+}
